@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sign Up | DocuIntel AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#59FF00",
+                        "primary-light": "#95FF77",
+                        "dark-main": "#1A1C1B",
+                        "dark-surface": "#2A2E2E",
+                        "dark-muted": "#555D58",
+                        "bg-light": "#F9FAFA",
+                        "tech-silver": "#E2E4E3",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "heading": ["Space Grotesk", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .data-grid-pattern {
+            background-image: radial-gradient(#59FF00 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+        .green-glow {
+            box-shadow: 0 0 25px -5px rgba(89, 255, 0, 0.4);
+        }
+        .custom-checkbox:checked {
+            background-color: #59FF00;
+            border-color: #59FF00;
+        }
+    </style>
+</head>
+
+<body class="bg-bg-light font-display text-dark-main min-h-screen flex items-center justify-center p-6">
+    <div class="absolute inset-0 data-grid-pattern opacity-5 pointer-events-none"></div>
+    <div
+        class="relative z-10 w-full max-w-4xl bg-white rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.05)] border border-tech-silver/50 overflow-hidden flex flex-col md:flex-row">
+        <div class="flex-1 p-8 md:p-12">
+            <div class="mb-10">
+                <div class="flex items-center gap-2 mb-6">
+                    <div class="bg-dark-main p-1.5 rounded-lg">
+                        <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                            <path clip-rule="evenodd"
+                                d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <span
+                        class="font-heading font-bold text-xl tracking-tight text-dark-main uppercase">DocuIntel</span>
+                </div>
+                <h1 class="font-heading text-3xl font-bold text-dark-main mb-2">Create your account</h1>
+                <p class="text-dark-muted">Join the leaders in intelligent document processing.</p>
+            </div>
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-dark-muted ml-1"
+                            for="firstname">First Name</label>
+                        <input
+                            class="w-full px-4 py-3 rounded-xl border border-tech-silver focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all placeholder:text-tech-silver/60"
+                            id="firstname" placeholder="John" type="text" />
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-dark-muted ml-1"
+                            for="lastname">Last Name</label>
+                        <input
+                            class="w-full px-4 py-3 rounded-xl border border-tech-silver focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all placeholder:text-tech-silver/60"
+                            id="lastname" placeholder="Doe" type="text" />
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-xs font-bold uppercase tracking-wider text-dark-muted ml-1" for="email">Work
+                        Email</label>
+                    <input
+                        class="w-full px-4 py-3 rounded-xl border border-tech-silver focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all placeholder:text-tech-silver/60"
+                        id="email" placeholder="john@company.com" type="email" />
+                </div>
+                <div class="space-y-3">
+                    <label class="text-xs font-bold uppercase tracking-wider text-dark-muted ml-1">Reason of
+                        Interest</label>
+                    <div class="grid grid-cols-1 gap-2">
+                        <label
+                            class="flex items-center gap-3 p-3 rounded-xl border border-tech-silver hover:bg-bg-light cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                            <input
+                                class="w-5 h-5 rounded text-primary border-tech-silver focus:ring-primary custom-checkbox"
+                                name="interest" type="checkbox" />
+                            <span class="text-sm font-medium text-dark-main">Business Automation</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 rounded-xl border border-tech-silver hover:bg-bg-light cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                            <input
+                                class="w-5 h-5 rounded text-primary border-tech-silver focus:ring-primary custom-checkbox"
+                                name="interest" type="checkbox" />
+                            <span class="text-sm font-medium text-dark-main">Academic / Research</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 rounded-xl border border-tech-silver hover:bg-bg-light cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                            <input
+                                class="w-5 h-5 rounded text-primary border-tech-silver focus:ring-primary custom-checkbox"
+                                name="interest" type="checkbox" />
+                            <span class="text-sm font-medium text-dark-main">Other</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="space-y-4 pt-4">
+                    <button
+                        class="w-full bg-primary text-dark-main py-4 rounded-xl font-bold text-lg green-glow hover:bg-primary-light transition-all transform active:scale-[0.98]"
+                        type="button">
+                        Start Free Trial
+                    </button>
+                    <div class="text-center">
+                        <button
+                            class="text-sm font-bold text-dark-muted hover:text-dark-main transition-colors decoration-primary underline-offset-4 underline"
+                            type="button">
+                            Continue as Guest
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div
+            class="w-full md:w-80 lg:w-96 bg-dark-main p-8 md:p-12 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-48 h-48 bg-primary/10 blur-[80px] -translate-y-1/2 translate-x-1/2">
+            </div>
+            <div class="relative z-10">
+                <h3 class="font-heading text-xl font-bold text-white mb-8">Why join us?</h3>
+                <ul class="space-y-8">
+                    <li class="flex gap-4">
+                        <div
+                            class="flex-shrink-0 w-10 h-10 rounded-lg bg-dark-surface border border-white/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-xl">history</span>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm mb-1">Save History</h4>
+                            <p class="text-white/50 text-xs leading-relaxed">Access your past document processing
+                                results and audit logs at any time.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div
+                            class="flex-shrink-0 w-10 h-10 rounded-lg bg-dark-surface border border-white/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-xl">database</span>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm mb-1">Custom Models</h4>
+                            <p class="text-white/50 text-xs leading-relaxed">Train specialized extraction schemas
+                                specific to your business needs.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div
+                            class="flex-shrink-0 w-10 h-10 rounded-lg bg-dark-surface border border-white/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary text-xl">api</span>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm mb-1">API Access</h4>
+                            <p class="text-white/50 text-xs leading-relaxed">Unlock high-volume processing and seamless
+                                enterprise integrations.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="mt-12 pt-8 border-t border-white/10 relative z-10">
+                <div class="flex items-center gap-3">
+                    <div class="flex -space-x-2">
+                        <div class="w-8 h-8 rounded-full border-2 border-dark-main bg-dark-surface"></div>
+                        <div class="w-8 h-8 rounded-full border-2 border-dark-main bg-primary-light"></div>
+                        <div class="w-8 h-8 rounded-full border-2 border-dark-main bg-dark-muted"></div>
+                    </div>
+                    <span class="text-[10px] text-white/40 font-bold uppercase tracking-widest leading-none">Trusted by
+                        500+ <br />Enterprises</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

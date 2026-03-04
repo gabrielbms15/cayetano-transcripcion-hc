@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background-color: #1A1C1B;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(20, 20, 20, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(50, 50, 50, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, #0B0C0C 0%, #1A1C1B 100%);
+  background-attachment: fixed;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Styles from landing.html */
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.data-grid-pattern {
+  background-image: radial-gradient(#59FF00 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+}
+
+.green-glow {
+  box-shadow: 0 0 25px -5px rgba(89, 255, 0, 0.4);
+}
+
+.text-dark-rich {
+  color: #1A1C1B;
+}
+
+/* Solutions Page Styles */
+.prismatic-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 1rem;
+  position: relative;
+  z-index: 1;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.prismatic-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 1.1rem;
+  padding: 1px;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.1));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.prismatic-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow:
+    0 0 20px rgba(89, 255, 0, 0.1),
+    inset 0 0 20px rgba(255, 255, 255, 0.02);
+}
+
+.prismatic-card:hover::before {
+  background: linear-gradient(45deg,
+      #ff000040,
+      #ff7f0040,
+      #ffff0040,
+      #00ff0040,
+      #0000ff40,
+      #4b008240,
+      #9400d340);
+  opacity: 1;
+}
+
+.prismatic-text-gradient {
+  background: linear-gradient(90deg, #fff, #a0ff95, #fff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-size: 200% auto;
+  animation: shimmer 5s linear infinite;
+}
+
+.horizontal-scroll {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-item {
+  scroll-snap-align: start;
+  flex: 0 0 350px;
+}
+
+@media (min-width: 1024px) {
+  .scroll-item {
+    flex: 0 0 400px;
+  }
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+}
+
+/* Cyber Card Styles */
+.cyber-card-wrapper {
+  filter: drop-shadow(0 0 0 rgba(0, 0, 0, 0));
+  transition: filter 0.3s ease;
+  clip-path: none;
+}
+
+.cyber-card-wrapper:hover {
+  filter: drop-shadow(0 0 8px rgba(149, 255, 119, 0.5));
+}
+
+.cyber-card-border {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1px;
+  transition: background 0.3s ease;
+  border-radius: 16px;
+}
+
+.cyber-card-wrapper:hover .cyber-card-border {
+  background: #95c901;
+  /*background: #c6ff1a;*/
+}
+
+.cyber-card-content {
+  background-color: #1A1C1B;
+  background-image:
+    linear-gradient(135deg,
+      #1A1C1B 0%,
+      #2C2C2C 50%,
+      #555555 100%),
+    repeating-linear-gradient(90deg,
+      transparent,
+      transparent 1px,
+      rgba(255, 255, 255, 0.03) 1px,
+      rgba(255, 255, 255, 0.03) 2px);
+  clip-path: none;
+  border-radius: 16px;
+}
+
+/* Vision Console (CV) Styles */
+.glass-panel {
+  background: rgba(18, 18, 20, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.active-glow {
+  border-color: rgba(191, 255, 0, 0.5);
+  box-shadow: 0 0 20px rgba(191, 255, 0, 0.15);
+}
+
+.lens-overlay {
+  background: radial-gradient(circle at center, transparent 40%, rgba(0, 0, 0, 0.4) 100%);
+  pointer-events: none;
+}
+
+.moving-grid {
+  background-size: 50px 50px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  animation: gridMove 20s linear infinite;
+}
+
+@keyframes gridMove {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 50px 50px;
+  }
+}
+
+.waveform-bar {
+  animation: wave 1.2s ease-in-out infinite;
+}
+
+.waveform-bar:nth-child(odd) {
+  animation-duration: 0.9s;
+}
+
+.waveform-bar:nth-child(2n) {
+  animation-duration: 1.1s;
+}
+
+.waveform-bar:nth-child(3n) {
+  animation-duration: 1.3s;
+}
+
+@keyframes wave {
+
+  0%,
+  100% {
+    height: 20%;
+    opacity: 0.3;
+  }
+
+  50% {
+    height: 90%;
+    opacity: 1;
+  }
+}
+
+.crosshair-spin {
+  animation: spin-slow 10s linear infinite;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mask-radial {
+  -webkit-mask-image: radial-gradient(circle, black 30%, transparent 80%);
+  mask-image: radial-gradient(circle, black 30%, transparent 80%);
+}
